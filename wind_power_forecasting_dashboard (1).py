@@ -14,7 +14,7 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-NOTEBOOK_URL = ""  # Paste your public GitHub notebook URL here later.
+NOTEBOOK_URL = "wind_forecasting_2017 (1).ipynb" 
 
 # Results: means across 3 random seeds, Penmanshiel SCADA 2017.
 RESULTS = [
